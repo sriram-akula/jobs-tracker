@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-28T01:38:32.204441+00:00",
+  "checked_at_utc": "2026-11-28T23:55:45.949272+00:00",
   "max_age_days_filter": 3,
   "results": [
     {
@@ -13,14 +13,8 @@
     {
       "company": "Fractal Analytics",
       "url": "https://fractal.ai/careers/",
-      "status": "ok_with_fresh_match",
-      "matches_under_3_days": [
-        {
-          "title_line": "Senior Data Scientist (5 to 8 Years)",
-          "age_days": 2,
-          "jd_context": "posted on Posted 2 Days Ago SR-48386 Senior Data Scientist (5 to 8 Years) locations 5 Locations posted on Posted 2 Days Ago SR-21926 Principal Account Lead \u2013 Insurance Domain locations London posted on Posted 3 Days Ago SR-47654 AI Engineer, Medical Affairrs locations Maryland"
-        }
-      ],
+      "status": "ok_role_found_no_date_or_stale",
+      "matches_under_3_days": [],
       "matches_no_date_found": [],
       "error": null
     },
@@ -331,10 +325,10 @@
     {
       "company": "Uni Cards",
       "url": "https://uni.cards/careers",
-      "status": "ok_no_matching_role_found",
+      "status": "blocked_or_failed",
       "matches_under_3_days": [],
       "matches_no_date_found": [],
-      "error": null
+      "error": "Page.goto: Timeout 35000ms exceeded.\nCall log:\nnavigating to \"https://uni.cards/careers\", waiting until \"domcontentloaded\"\n"
     },
     {
       "company": "KreditBee",
