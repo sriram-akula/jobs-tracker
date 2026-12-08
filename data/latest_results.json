@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-07T00:34:11.328085+00:00",
+  "checked_at_utc": "2026-12-08T06:15:16.549927+00:00",
   "max_age_days_filter": 3,
   "results": [
     {
@@ -95,15 +95,9 @@
     {
       "company": "Course5 Intelligence",
       "url": "https://course5i.com/careers/",
-      "status": "ok_role_found_no_date_or_stale",
+      "status": "ok_no_matching_role_found",
       "matches_under_3_days": [],
-      "matches_no_date_found": [
-        {
-          "title_line": "Senior Data Scientist",
-          "age_days": null,
-          "jd_context": "India United States Bengaluru Senior Data Scientist Experience: 6\u20138 yrs \u2022 permanent Bengaluru Principal Data Scientist Experience: 10\u201315 yrs \u2022 permanent Bengaluru Senior Analyst Experience: 2\u20135 yrs \u2022 consultant Bengaluru Senior Analyst Experience: 1\u20133 yrs \u2022 permanent Bengaluru Senior Analyst Experience: 5\u20137 yrs \u2022 permanent Bengaluru"
-        }
-      ],
+      "matches_no_date_found": [],
       "error": null
     },
     {
@@ -317,16 +311,10 @@
     {
       "company": "Cashfree Payments",
       "url": "https://www.cashfree.com/careers/",
-      "status": "ok_role_found_no_date_or_stale",
+      "status": "blocked_or_failed",
       "matches_under_3_days": [],
-      "matches_no_date_found": [
-        {
-          "title_line": "Data Scientist-3",
-          "age_days": null,
-          "jd_context": "Full time \u2022 On-Site Apply Now Engineering Data Scientist-3 Bengaluru, Karnataka, India Full time \u2022 On-Site Apply Now Engineering Senior Technical Program Manager Bengaluru, Karnataka, India Full time \u2022 On-Site Apply Now Engineering Principal Security Engineer Bengaluru, Karnataka, India Full time \u2022 On-Site Apply Now Engineering"
-        }
-      ],
-      "error": null
+      "matches_no_date_found": [],
+      "error": "Page.goto: Timeout 35000ms exceeded.\nCall log:\nnavigating to \"https://www.cashfree.com/careers/\", waiting until \"domcontentloaded\"\n"
     },
     {
       "company": "Uni Cards",
@@ -677,20 +665,9 @@
     {
       "company": "Intuit",
       "url": "https://jobs.intuit.com",
-      "status": "ok_role_found_no_date_or_stale",
+      "status": "ok_no_matching_role_found",
       "matches_under_3_days": [],
-      "matches_no_date_found": [
-        {
-          "title_line": "10 Skills You Need to Succeed as a Data Scientist",
-          "age_days": null,
-          "jd_context": "How AI Is Transforming Financial Technology (Fintech) AI is transforming fintech beyond traditional automation with intelligent systems for personalized experiences, real-time fraud detection, and efficiency. Blog 10 Skills You Need to Succeed as a Data Scientist Considering a career as a data scientist? Explore essential data science skills to enhance your career prospects with Intuit as your guide. Blog How Intuit data analysts write SQL 2x faster with internal GenAI tool For Intuit, turning data into actionable insights is pivotal to our success in delivering awesome experiences to 100 million customers That\u2019s why we\u2019ve developed an internal generative AI powered tool called Query Kickstart to improve speed to insight by accelerating SQL query authoring for our data workers. 66 Results found. Sign Up for Job Alerts Be the first to find out about open jobs that fit what you're looking for. Sign Up Sitemap Insight Betterworks About Us Careers Press Room"
-        },
-        {
-          "title_line": "Considering a career as a data scientist? Explore essential data science skills to enhance your career prospects with Intuit as your guide.",
-          "age_days": null,
-          "jd_context": "AI is transforming fintech beyond traditional automation with intelligent systems for personalized experiences, real-time fraud detection, and efficiency. Blog 10 Skills You Need to Succeed as a Data Scientist Considering a career as a data scientist? Explore essential data science skills to enhance your career prospects with Intuit as your guide. Blog How Intuit data analysts write SQL 2x faster with internal GenAI tool For Intuit, turning data into actionable insights is pivotal to our success in delivering awesome experiences to 100 million customers That\u2019s why we\u2019ve developed an internal generative AI powered tool called Query Kickstart to improve speed to insight by accelerating SQL query authoring for our data workers. 66 Results found. Sign Up for Job Alerts Be the first to find out about open jobs that fit what you're looking for. Sign Up Sitemap Insight Betterworks About Us Careers Press Room \u00a9 2025 Intuit Inc. All rights reserved."
-        }
-      ],
+      "matches_no_date_found": [],
       "error": null
     },
     {
