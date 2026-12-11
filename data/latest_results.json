@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-10T07:50:46.733467+00:00",
+  "checked_at_utc": "2026-12-11T09:25:45.679691+00:00",
   "max_age_days_filter": 3,
   "results": [
     {
@@ -13,7 +13,7 @@
     {
       "company": "Fractal Analytics",
       "url": "https://fractal.ai/careers/",
-      "status": "ok_role_found_no_date_or_stale",
+      "status": "ok_no_matching_role_found",
       "matches_under_3_days": [],
       "matches_no_date_found": [],
       "error": null
@@ -71,10 +71,10 @@
     {
       "company": "Tiger Analytics",
       "url": "https://www.tigeranalytics.com/careers/",
-      "status": "ok_no_matching_role_found",
+      "status": "blocked_or_failed",
       "matches_under_3_days": [],
       "matches_no_date_found": [],
-      "error": null
+      "error": "Page.goto: net::ERR_CERT_REVOKED at https://www.tigeranalytics.com/careers/\nCall log:\nnavigating to \"https://www.tigeranalytics.com/careers/\", waiting until \"domcontentloaded\"\n"
     },
     {
       "company": "Mu Sigma",
@@ -177,9 +177,15 @@
     {
       "company": "Marlabs",
       "url": "https://www.marlabs.com/careers",
-      "status": "ok_no_matching_role_found",
+      "status": "ok_role_found_no_date_or_stale",
       "matches_under_3_days": [],
-      "matches_no_date_found": [],
+      "matches_no_date_found": [
+        {
+          "title_line": "As a part of the Google Cloud Partner Network, Marlabs transforms organizations into data-driven and AI-empowered enterprises. The Google Cloud Platform has hun",
+          "age_days": null,
+          "jd_context": "Amazon AWS Part of the AWS Partner Network (APN), Marlabs\u2019 certified experts can meet all your AWS needs. We provide scalable, future-ready AWS solutions for data initiatives, digital infrastructures, cloud migrations, application development, AI implementations, and more. Google Cloud As a part of the Google Cloud Partner Network, Marlabs transforms organizations into data-driven and AI-empowered enterprises. The Google Cloud Platform has hundreds of tools in their AI, ML, and data analytics suite, and our experts are here to help you navigate which ones will best meet your organization\u2019s needs. Microsoft As an official partner of Microsoft Fabric, Marlabs implements solutions for Azure, Power BI, Data Factory, Power Apps, and Copilot. For over 18 years, we\u2019ve taken clients from strategy through execution for all their Microsoft needs and enabled internal teams to fully adopt their solutions. Snowflake With our team of certified Snowflake architects, Marlabs is uniquely positioned to shorten your time to value with Snowflake\u2019s data warehousing. Our architects partner with you to develop a holistic and well-integrated solution that enables you to reach your business objectives. Perfecter.ai An official Perfecter.ai partner, Marlabs employs autonomous intelligence through Perfecter.ai AI agents. These solutions are particularly well-known in the financial services industry for offering secure, automatic workflows that slash manual effort by 70%. Profisee Marlabs is a certified partner with Profisee, a leader in data management software. Their solutions are tailored for integration with Microsoft environments, and our cross-trained experts are specially qualified to help organizations bring their data strategy to life with these integrations. ArchLynk SAP Marlabs\u2019 certified Databricks engineers, together with their expert SAP partners at ArchLynk, bridge the gap between operational and supply chain data within SAP and the innovative data science and AI capabilities of"
+        }
+      ],
       "error": null
     },
     {
@@ -297,10 +303,10 @@
     {
       "company": "Paytm",
       "url": "https://paytm.com/careers",
-      "status": "blocked_or_failed",
+      "status": "ok_no_matching_role_found",
       "matches_under_3_days": [],
       "matches_no_date_found": [],
-      "error": "Page.goto: Timeout 35000ms exceeded.\nCall log:\nnavigating to \"https://paytm.com/careers\", waiting until \"domcontentloaded\"\n"
+      "error": null
     },
     {
       "company": "Cashfree Payments",
@@ -861,7 +867,17 @@
         {
           "title_line": "Lead Data Analyst",
           "age_days": null,
-          "jd_context": "Experience: 5 - 7 Years Location: MEXICO CITY IT Lead Data Analyst Skills: Data analysis Experience: 8 - 10 Years Location: JUNO BEACH IT Tech Lead - Software Engineer Skills: Azure DevOps Experience: 5 - 12 Years Location: BENGALURU Post Your Resume / Registration (*) Asterisk denotes mandatory fields Present Country Of Residence Afghanistan Albania Algeria"
+          "jd_context": "Experience: 3 - 12 Years Location: TOKYO IT Lead Data Analyst Skills: 5G Core Architecture & Design Experience: 4 - 10 Years Location: GURUGRAM IT Sr. Software Engineer Skills: GitHub Experience: 4 - 7 Years Location: CHENNAI IT Senior Data Engineer \u2013 Databricks on GCP Skills: Data analysis Experience: 8 - 12 Years Location: SYDNEY IT"
+        },
+        {
+          "title_line": "Security Data Scientist",
+          "age_days": null,
+          "jd_context": "Experience: 8 - 16 Years Location: NEW YORK IT Security Data Scientist Skills: SQL Experience: 5 - 8 Years Location: AUSTIN IT Lead Data Analyst Skills: Business Analysis Experience: 5 - 18 Years Location: SAN JOSE IT Full Stack Solution Architect Skills: Java full Stack Experience: 10 - 15 Years Location: DEARBORN Post Your Resume / Registration"
+        },
+        {
+          "title_line": "Lead Data Analyst",
+          "age_days": null,
+          "jd_context": "Experience: 5 - 8 Years Location: AUSTIN IT Lead Data Analyst Skills: Business Analysis Experience: 5 - 18 Years Location: SAN JOSE IT Full Stack Solution Architect Skills: Java full Stack Experience: 10 - 15 Years Location: DEARBORN Post Your Resume / Registration (*) Asterisk denotes mandatory fields Present Country Of Residence Afghanistan Albania Algeria"
         }
       ],
       "error": null
