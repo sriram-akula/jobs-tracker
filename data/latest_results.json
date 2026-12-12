@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-11T09:25:45.679691+00:00",
+  "checked_at_utc": "2026-12-12T09:55:23.556417+00:00",
   "max_age_days_filter": 3,
   "results": [
     {
@@ -71,10 +71,10 @@
     {
       "company": "Tiger Analytics",
       "url": "https://www.tigeranalytics.com/careers/",
-      "status": "blocked_or_failed",
+      "status": "ok_no_matching_role_found",
       "matches_under_3_days": [],
       "matches_no_date_found": [],
-      "error": "Page.goto: net::ERR_CERT_REVOKED at https://www.tigeranalytics.com/careers/\nCall log:\nnavigating to \"https://www.tigeranalytics.com/careers/\", waiting until \"domcontentloaded\"\n"
+      "error": null
     },
     {
       "company": "Mu Sigma",
@@ -303,10 +303,10 @@
     {
       "company": "Paytm",
       "url": "https://paytm.com/careers",
-      "status": "ok_no_matching_role_found",
+      "status": "blocked_or_failed",
       "matches_under_3_days": [],
       "matches_no_date_found": [],
-      "error": null
+      "error": "Page.goto: Timeout 35000ms exceeded.\nCall log:\nnavigating to \"https://paytm.com/careers\", waiting until \"domcontentloaded\"\n"
     },
     {
       "company": "Cashfree Payments",
@@ -861,25 +861,9 @@
     {
       "company": "Tech Mahindra",
       "url": "https://careers.techmahindra.com",
-      "status": "ok_role_found_no_date_or_stale",
+      "status": "ok_no_matching_role_found",
       "matches_under_3_days": [],
-      "matches_no_date_found": [
-        {
-          "title_line": "Lead Data Analyst",
-          "age_days": null,
-          "jd_context": "Experience: 3 - 12 Years Location: TOKYO IT Lead Data Analyst Skills: 5G Core Architecture & Design Experience: 4 - 10 Years Location: GURUGRAM IT Sr. Software Engineer Skills: GitHub Experience: 4 - 7 Years Location: CHENNAI IT Senior Data Engineer \u2013 Databricks on GCP Skills: Data analysis Experience: 8 - 12 Years Location: SYDNEY IT"
-        },
-        {
-          "title_line": "Security Data Scientist",
-          "age_days": null,
-          "jd_context": "Experience: 8 - 16 Years Location: NEW YORK IT Security Data Scientist Skills: SQL Experience: 5 - 8 Years Location: AUSTIN IT Lead Data Analyst Skills: Business Analysis Experience: 5 - 18 Years Location: SAN JOSE IT Full Stack Solution Architect Skills: Java full Stack Experience: 10 - 15 Years Location: DEARBORN Post Your Resume / Registration"
-        },
-        {
-          "title_line": "Lead Data Analyst",
-          "age_days": null,
-          "jd_context": "Experience: 5 - 8 Years Location: AUSTIN IT Lead Data Analyst Skills: Business Analysis Experience: 5 - 18 Years Location: SAN JOSE IT Full Stack Solution Architect Skills: Java full Stack Experience: 10 - 15 Years Location: DEARBORN Post Your Resume / Registration (*) Asterisk denotes mandatory fields Present Country Of Residence Afghanistan Albania Algeria"
-        }
-      ],
+      "matches_no_date_found": [],
       "error": null
     },
     {
