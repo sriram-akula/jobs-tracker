@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-17T22:25:19.900941+00:00",
+  "checked_at_utc": "2026-12-18T22:21:12.587439+00:00",
   "max_age_days_filter": 3,
   "results": [
     {
@@ -13,8 +13,19 @@
     {
       "company": "Fractal Analytics",
       "url": "https://fractal.ai/careers/",
-      "status": "ok_role_found_no_date_or_stale",
-      "matches_under_3_days": [],
+      "status": "ok_with_fresh_match",
+      "matches_under_3_days": [
+        {
+          "title_line": "Senior Data Scientist",
+          "age_days": 0,
+          "jd_context": "posted on Posted Today SR-49516 Senior Data Scientist locations Mumbai posted on Posted Today SR-49453 Data Scientist locations New York posted on Posted Yesterday SR-47889 ML Ops Engineer (Core ML + MLOps) locations 6 Locations"
+        },
+        {
+          "title_line": "Data Scientist",
+          "age_days": 0,
+          "jd_context": "posted on Posted Today SR-49453 Data Scientist locations New York posted on Posted Yesterday SR-47889 ML Ops Engineer (Core ML + MLOps) locations 6 Locations posted on Posted Today SR-42584 Consulting Lead - Pharma / Life Sciences locations Paris"
+        }
+      ],
       "matches_no_date_found": [],
       "error": null
     },
@@ -177,9 +188,15 @@
     {
       "company": "Marlabs",
       "url": "https://www.marlabs.com/careers",
-      "status": "ok_no_matching_role_found",
+      "status": "ok_role_found_no_date_or_stale",
       "matches_under_3_days": [],
-      "matches_no_date_found": [],
+      "matches_no_date_found": [
+        {
+          "title_line": "As a part of the Google Cloud Partner Network, Marlabs transforms organizations into data-driven and AI-empowered enterprises. The Google Cloud Platform has hun",
+          "age_days": null,
+          "jd_context": "Amazon AWS Part of the AWS Partner Network (APN), Marlabs\u2019 certified experts can meet all your AWS needs. We provide scalable, future-ready AWS solutions for data initiatives, digital infrastructures, cloud migrations, application development, AI implementations, and more. Google Cloud As a part of the Google Cloud Partner Network, Marlabs transforms organizations into data-driven and AI-empowered enterprises. The Google Cloud Platform has hundreds of tools in their AI, ML, and data analytics suite, and our experts are here to help you navigate which ones will best meet your organization\u2019s needs. Microsoft As an official partner of Microsoft Fabric, Marlabs implements solutions for Azure, Power BI, Data Factory, Power Apps, and Copilot. For over 18 years, we\u2019ve taken clients from strategy through execution for all their Microsoft needs and enabled internal teams to fully adopt their solutions. Snowflake With our team of certified Snowflake architects, Marlabs is uniquely positioned to shorten your time to value with Snowflake\u2019s data warehousing. Our architects partner with you to develop a holistic and well-integrated solution that enables you to reach your business objectives. Perfecter.ai An official Perfecter.ai partner, Marlabs employs autonomous intelligence through Perfecter.ai AI agents. These solutions are particularly well-known in the financial services industry for offering secure, automatic workflows that slash manual effort by 70%. Profisee Marlabs is a certified partner with Profisee, a leader in data management software. Their solutions are tailored for integration with Microsoft environments, and our cross-trained experts are specially qualified to help organizations bring their data strategy to life with these integrations. ArchLynk SAP Marlabs\u2019 certified Databricks engineers, together with their expert SAP partners at ArchLynk, bridge the gap between operational and supply chain data within SAP and the innovative data science and AI capabilities of"
+        }
+      ],
       "error": null
     },
     {
@@ -189,19 +206,19 @@
       "matches_under_3_days": [],
       "matches_no_date_found": [
         {
+          "title_line": "Consultant Data Scientist - MMM",
+          "age_days": null,
+          "jd_context": "PRI00110 View Job DATA SCIENCE Consultant Data Scientist - MMM London, UK 4-7 years Contract DAT00109 View Job Senior Principal - TMO Manager India 12-15 years Full Time SEN00108 View Job ENGINEERING Senior Associate - GCP DevOps Engineer Bengaluru"
+        },
+        {
           "title_line": "Senior Associate - Data Scientist \u2013 Demand Forecasting",
           "age_days": null,
-          "jd_context": "SEN00093 View Job DATA SCIENCE Senior Associate - Data Scientist \u2013 Demand Forecasting Bengaluru 2-5 years Full Time SEN00091 View Job DATA SCIENCE Senior Associate - Data Scientist \u2013 MMM Bengaluru 2-5 years Full Time SEN00090 View Job DATA SCIENCE Data Scientist-Intern"
+          "jd_context": "SRD00101 View Job DATA SCIENCE Senior Associate - Data Scientist \u2013 Demand Forecasting Bengaluru 2-5 years Full Time SEN00091 View Job DATA SCIENCE Senior Associate - Data Scientist \u2013 MMM Bengaluru 2-5 years Full Time SEN00090 View Job GROWTH Senior Director - Account Manager"
         },
         {
           "title_line": "Senior Associate - Data Scientist \u2013 MMM",
           "age_days": null,
-          "jd_context": "SEN00091 View Job DATA SCIENCE Senior Associate - Data Scientist \u2013 MMM Bengaluru 2-5 years Full Time SEN00090 View Job DATA SCIENCE Data Scientist-Intern Bengaluru 0-1 years Internship DAT00089 View Job PEOPLE HYBRID"
-        },
-        {
-          "title_line": "Data Scientist-Intern",
-          "age_days": null,
-          "jd_context": "SEN00090 View Job DATA SCIENCE Data Scientist-Intern Bengaluru 0-1 years Internship DAT00089 View Job PEOPLE HYBRID Talent Acquisition Intern Bengaluru (HSR Layout) 0-1 years Internship TAL00088 View Job GROWTH"
+          "jd_context": "SEN00091 View Job DATA SCIENCE Senior Associate - Data Scientist \u2013 MMM Bengaluru 2-5 years Full Time SEN00090 View Job GROWTH Senior Director - Account Manager Chicago, IL 15-20 years Full Time SEN00087 View Job ENGINEERING Technical Architect \u2013 Azure & GCP"
         }
       ],
       "error": null
@@ -327,7 +344,7 @@
         {
           "title_line": "Data Scientist-3",
           "age_days": null,
-          "jd_context": "Full time \u2022 On-Site Apply Now Engineering Data Scientist-3 Bengaluru, Karnataka, India Full time \u2022 On-Site Apply Now Engineering Senior Technical Program Manager Bengaluru, Karnataka, India Full time \u2022 On-Site Apply Now Engineering Principal Security Engineer Bengaluru, Karnataka, India Full time \u2022 On-Site Apply Now Engineering"
+          "jd_context": "Full time \u2022 On-Site Apply Now Engineering Data Scientist-3 Bengaluru, Karnataka, India Full time \u2022 On-Site Apply Now Engineering Senior Technical Program Manager Bengaluru, Karnataka, India Full time \u2022 On-Site Apply Now Engineering Software Development Manager (Fullstack) Bengaluru, Karnataka, India Full time \u2022 On-Site Apply Now Engineering"
         }
       ],
       "error": null
@@ -335,10 +352,10 @@
     {
       "company": "Uni Cards",
       "url": "https://uni.cards/careers",
-      "status": "ok_no_matching_role_found",
+      "status": "blocked_or_failed",
       "matches_under_3_days": [],
       "matches_no_date_found": [],
-      "error": null
+      "error": "Page.goto: Timeout 35000ms exceeded.\nCall log:\nnavigating to \"https://uni.cards/careers\", waiting until \"domcontentloaded\"\n"
     },
     {
       "company": "KreditBee",
