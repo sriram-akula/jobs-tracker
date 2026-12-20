@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-19T21:37:49.503693+00:00",
+  "checked_at_utc": "2026-12-20T21:54:56.100648+00:00",
   "max_age_days_filter": 3,
   "results": [
     {
@@ -13,8 +13,19 @@
     {
       "company": "Fractal Analytics",
       "url": "https://fractal.ai/careers/",
-      "status": "ok_no_matching_role_found",
-      "matches_under_3_days": [],
+      "status": "ok_with_fresh_match",
+      "matches_under_3_days": [
+        {
+          "title_line": "Senior Data Scientist",
+          "age_days": 2,
+          "jd_context": "posted on Posted 2 Days Ago SR-49516 Senior Data Scientist locations Mumbai posted on Posted 2 Days Ago SR-49453 Data Scientist locations New York posted on Posted 3 Days Ago SR-47889 ML Ops Engineer (Core ML + MLOps) locations 6 Locations"
+        },
+        {
+          "title_line": "Data Scientist",
+          "age_days": 2,
+          "jd_context": "posted on Posted 2 Days Ago SR-49453 Data Scientist locations New York posted on Posted 3 Days Ago SR-47889 ML Ops Engineer (Core ML + MLOps) locations 6 Locations posted on Posted 2 Days Ago SR-42584 Consulting Lead - Pharma / Life Sciences locations Paris"
+        }
+      ],
       "matches_no_date_found": [],
       "error": null
     },
@@ -177,9 +188,15 @@
     {
       "company": "Marlabs",
       "url": "https://www.marlabs.com/careers",
-      "status": "ok_no_matching_role_found",
+      "status": "ok_role_found_no_date_or_stale",
       "matches_under_3_days": [],
-      "matches_no_date_found": [],
+      "matches_no_date_found": [
+        {
+          "title_line": "As a part of the Google Cloud Partner Network, Marlabs transforms organizations into data-driven and AI-empowered enterprises. The Google Cloud Platform has hun",
+          "age_days": null,
+          "jd_context": "Amazon AWS Part of the AWS Partner Network (APN), Marlabs\u2019 certified experts can meet all your AWS needs. We provide scalable, future-ready AWS solutions for data initiatives, digital infrastructures, cloud migrations, application development, AI implementations, and more. Google Cloud As a part of the Google Cloud Partner Network, Marlabs transforms organizations into data-driven and AI-empowered enterprises. The Google Cloud Platform has hundreds of tools in their AI, ML, and data analytics suite, and our experts are here to help you navigate which ones will best meet your organization\u2019s needs. Microsoft As an official partner of Microsoft Fabric, Marlabs implements solutions for Azure, Power BI, Data Factory, Power Apps, and Copilot. For over 18 years, we\u2019ve taken clients from strategy through execution for all their Microsoft needs and enabled internal teams to fully adopt their solutions. Snowflake With our team of certified Snowflake architects, Marlabs is uniquely positioned to shorten your time to value with Snowflake\u2019s data warehousing. Our architects partner with you to develop a holistic and well-integrated solution that enables you to reach your business objectives. Perfecter.ai An official Perfecter.ai partner, Marlabs employs autonomous intelligence through Perfecter.ai AI agents. These solutions are particularly well-known in the financial services industry for offering secure, automatic workflows that slash manual effort by 70%. Profisee Marlabs is a certified partner with Profisee, a leader in data management software. Their solutions are tailored for integration with Microsoft environments, and our cross-trained experts are specially qualified to help organizations bring their data strategy to life with these integrations. ArchLynk SAP Marlabs\u2019 certified Databricks engineers, together with their expert SAP partners at ArchLynk, bridge the gap between operational and supply chain data within SAP and the innovative data science and AI capabilities of"
+        }
+      ],
       "error": null
     },
     {
@@ -340,10 +357,10 @@
     {
       "company": "Uni Cards",
       "url": "https://uni.cards/careers",
-      "status": "blocked_or_failed",
+      "status": "ok_no_matching_role_found",
       "matches_under_3_days": [],
       "matches_no_date_found": [],
-      "error": "Page.goto: Timeout 35000ms exceeded.\nCall log:\nnavigating to \"https://uni.cards/careers\", waiting until \"domcontentloaded\"\n"
+      "error": null
     },
     {
       "company": "KreditBee",
