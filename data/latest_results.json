@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-22T00:59:57.386008+00:00",
+  "checked_at_utc": "2026-12-22T23:30:35.776980+00:00",
   "max_age_days_filter": 3,
   "results": [
     {
@@ -13,7 +13,7 @@
     {
       "company": "Fractal Analytics",
       "url": "https://fractal.ai/careers/",
-      "status": "ok_role_found_no_date_or_stale",
+      "status": "ok_no_matching_role_found",
       "matches_under_3_days": [],
       "matches_no_date_found": [],
       "error": null
@@ -324,10 +324,10 @@
     {
       "company": "Paytm",
       "url": "https://paytm.com/careers",
-      "status": "blocked_or_failed",
+      "status": "ok_no_matching_role_found",
       "matches_under_3_days": [],
       "matches_no_date_found": [],
-      "error": "Page.goto: Timeout 35000ms exceeded.\nCall log:\nnavigating to \"https://paytm.com/careers\", waiting until \"domcontentloaded\"\n"
+      "error": null
     },
     {
       "company": "Cashfree Payments",
@@ -941,10 +941,10 @@
     {
       "company": "ICICI Bank",
       "url": "https://www.icicicareers.com",
-      "status": "ok_no_matching_role_found",
+      "status": "blocked_or_failed",
       "matches_under_3_days": [],
       "matches_no_date_found": [],
-      "error": null
+      "error": "Page.goto: Timeout 35000ms exceeded.\nCall log:\nnavigating to \"https://www.icicicareers.com/\", waiting until \"domcontentloaded\"\n"
     },
     {
       "company": "Axis Bank",
