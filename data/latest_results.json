@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-22T23:30:35.776980+00:00",
+  "checked_at_utc": "2026-12-23T23:25:53.191761+00:00",
   "max_age_days_filter": 3,
   "results": [
     {
@@ -13,7 +13,7 @@
     {
       "company": "Fractal Analytics",
       "url": "https://fractal.ai/careers/",
-      "status": "ok_no_matching_role_found",
+      "status": "ok_role_found_no_date_or_stale",
       "matches_under_3_days": [],
       "matches_no_date_found": [],
       "error": null
@@ -169,23 +169,23 @@
     {
       "company": "Crayon Data",
       "url": "https://www.crayondata.com/careers/",
-      "status": "ok_no_matching_role_found",
+      "status": "ok_role_found_no_date_or_stale",
       "matches_under_3_days": [],
-      "matches_no_date_found": [],
+      "matches_no_date_found": [
+        {
+          "title_line": "Associate Data Scientist",
+          "age_days": null,
+          "jd_context": "At Crayon, every challenge has been an opportunity to learn something new. The exposure to diverse technologies, real-world projects, and collaborative teams has helped me grow both technically and professionally. What makes the journey special is the encouragement to explore, take ownership, and continuously push beyond my comfort zone. BS Boobalamurugan S Associate Data Scientist \u201c I choose to stay at Crayon Data because of the trust, freedom, and opportunities I get to learn and grow. The culture encourages us to take ownership, share ideas, experiment, and take responsibility. The best part? You are never expected to just follow a path; you are encouraged to create one. MP Meenakshi Priyadharshini Manager - Talent Acquisition \u201c In 3 years at Crayon Data, I\u2019ve grown from a full-stack engineer into building workflow and agentic AI apps for real enterprise problems, with the freedom to own them end-to-end and keep growing into deeper AI work. MM Madasamy Mariappan Lead - UI Engineering \u201c At Crayon, it\u2019s the people and culture that make the difference. The environment is dynamic and fast-paced, challenging you to grow while surrounding you with genuine encouragement, collaboration, and support. SK Sree Krishna"
+        }
+      ],
       "error": null
     },
     {
       "company": "Marlabs",
       "url": "https://www.marlabs.com/careers",
-      "status": "ok_role_found_no_date_or_stale",
+      "status": "ok_no_matching_role_found",
       "matches_under_3_days": [],
-      "matches_no_date_found": [
-        {
-          "title_line": "As a part of the Google Cloud Partner Network, Marlabs transforms organizations into data-driven and AI-empowered enterprises. The Google Cloud Platform has hun",
-          "age_days": null,
-          "jd_context": "Amazon AWS Part of the AWS Partner Network (APN), Marlabs\u2019 certified experts can meet all your AWS needs. We provide scalable, future-ready AWS solutions for data initiatives, digital infrastructures, cloud migrations, application development, AI implementations, and more. Google Cloud As a part of the Google Cloud Partner Network, Marlabs transforms organizations into data-driven and AI-empowered enterprises. The Google Cloud Platform has hundreds of tools in their AI, ML, and data analytics suite, and our experts are here to help you navigate which ones will best meet your organization\u2019s needs. Microsoft As an official partner of Microsoft Fabric, Marlabs implements solutions for Azure, Power BI, Data Factory, Power Apps, and Copilot. For over 18 years, we\u2019ve taken clients from strategy through execution for all their Microsoft needs and enabled internal teams to fully adopt their solutions. Snowflake With our team of certified Snowflake architects, Marlabs is uniquely positioned to shorten your time to value with Snowflake\u2019s data warehousing. Our architects partner with you to develop a holistic and well-integrated solution that enables you to reach your business objectives. Perfecter.ai An official Perfecter.ai partner, Marlabs employs autonomous intelligence through Perfecter.ai AI agents. These solutions are particularly well-known in the financial services industry for offering secure, automatic workflows that slash manual effort by 70%. Profisee Marlabs is a certified partner with Profisee, a leader in data management software. Their solutions are tailored for integration with Microsoft environments, and our cross-trained experts are specially qualified to help organizations bring their data strategy to life with these integrations. ArchLynk SAP Marlabs\u2019 certified Databricks engineers, together with their expert SAP partners at ArchLynk, bridge the gap between operational and supply chain data within SAP and the innovative data science and AI capabilities of"
-        }
-      ],
+      "matches_no_date_found": [],
       "error": null
     },
     {
@@ -197,7 +197,7 @@
         {
           "title_line": "Consultant - Data Scientist - MMM /AI - Onsite",
           "age_days": null,
-          "jd_context": "1 Showing 16 of 16 roles DATA SCIENCE Consultant - Data Scientist - MMM /AI - Onsite London, UK 5-8 years Contract PRI00110 View Job DATA SCIENCE Senior Associate - Data Scientist - MMM - Onsite London, UK 3-5 years Contract DAT00109 View Job Senior Principal - TMO Manager India"
+          "jd_context": "MAC00112 View Job DATA SCIENCE Consultant - Data Scientist - MMM /AI - Onsite London, UK 5-8 years Contract PRI00110 View Job DATA SCIENCE Senior Associate - Data Scientist - MMM - Onsite London, UK 3-5 years Contract DAT00109 View Job Senior Principal - TMO Manager India"
         },
         {
           "title_line": "Senior Associate - Data Scientist - MMM - Onsite",
@@ -882,9 +882,15 @@
     {
       "company": "Tech Mahindra",
       "url": "https://careers.techmahindra.com",
-      "status": "ok_no_matching_role_found",
+      "status": "ok_role_found_no_date_or_stale",
       "matches_under_3_days": [],
-      "matches_no_date_found": [],
+      "matches_no_date_found": [
+        {
+          "title_line": "Sr. Data Analyst / Engineer",
+          "age_days": null,
+          "jd_context": "Experience: 7 - 10 Years Location: FLORHAM PARK IT Sr. Data Analyst / Engineer Skills: Data analysis Experience: 8 - 10 Years Location: FLORHAM PARK IT Lead IT Engineer Skills: Java 11 Experience: 8 - 10 Years Location: PLANO IT Fiber Engineer Skills: Network Analytics Experience: 10 - 15 Years Location: REDMOND IT"
+        }
+      ],
       "error": null
     },
     {
@@ -941,10 +947,10 @@
     {
       "company": "ICICI Bank",
       "url": "https://www.icicicareers.com",
-      "status": "blocked_or_failed",
+      "status": "ok_no_matching_role_found",
       "matches_under_3_days": [],
       "matches_no_date_found": [],
-      "error": "Page.goto: Timeout 35000ms exceeded.\nCall log:\nnavigating to \"https://www.icicicareers.com/\", waiting until \"domcontentloaded\"\n"
+      "error": null
     },
     {
       "company": "Axis Bank",
