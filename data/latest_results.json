@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-23T23:25:53.191761+00:00",
+  "checked_at_utc": "2026-12-24T23:13:16.930124+00:00",
   "max_age_days_filter": 3,
   "results": [
     {
@@ -886,9 +886,9 @@
       "matches_under_3_days": [],
       "matches_no_date_found": [
         {
-          "title_line": "Sr. Data Analyst / Engineer",
+          "title_line": "Data Scientist",
           "age_days": null,
-          "jd_context": "Experience: 7 - 10 Years Location: FLORHAM PARK IT Sr. Data Analyst / Engineer Skills: Data analysis Experience: 8 - 10 Years Location: FLORHAM PARK IT Lead IT Engineer Skills: Java 11 Experience: 8 - 10 Years Location: PLANO IT Fiber Engineer Skills: Network Analytics Experience: 10 - 15 Years Location: REDMOND IT"
+          "jd_context": "Experience: 3 - 5 Years Location: SAN DIEGO IT Data Scientist Skills: Data Science Essentials Experience: 4 - 7 Years Location: HYDERABAD IT Sr. E&D Engineer Skills: Electrical CAD Experience: 2 - 19 Years Location: PUNE IT Sr. Engineer- Embedded Systems Skills: Low power Electronics Power Optimization Experience: 4 - 13 Years Location: PUNE IT"
         }
       ],
       "error": null
@@ -947,10 +947,10 @@
     {
       "company": "ICICI Bank",
       "url": "https://www.icicicareers.com",
-      "status": "ok_no_matching_role_found",
+      "status": "blocked_or_failed",
       "matches_under_3_days": [],
       "matches_no_date_found": [],
-      "error": null
+      "error": "Page.goto: Timeout 35000ms exceeded.\nCall log:\nnavigating to \"https://www.icicicareers.com/\", waiting until \"domcontentloaded\"\n"
     },
     {
       "company": "Axis Bank",
