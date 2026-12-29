@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-27T22:37:23.557428+00:00",
+  "checked_at_utc": "2026-12-29T02:05:41.826588+00:00",
   "max_age_days_filter": 3,
   "results": [
     {
@@ -13,7 +13,7 @@
     {
       "company": "Fractal Analytics",
       "url": "https://fractal.ai/careers/",
-      "status": "ok_no_matching_role_found",
+      "status": "ok_role_found_no_date_or_stale",
       "matches_under_3_days": [],
       "matches_no_date_found": [],
       "error": null
@@ -169,16 +169,10 @@
     {
       "company": "Crayon Data",
       "url": "https://www.crayondata.com/careers/",
-      "status": "ok_role_found_no_date_or_stale",
+      "status": "blocked_or_failed",
       "matches_under_3_days": [],
-      "matches_no_date_found": [
-        {
-          "title_line": "Associate Data Scientist",
-          "age_days": null,
-          "jd_context": "At Crayon, every challenge has been an opportunity to learn something new. The exposure to diverse technologies, real-world projects, and collaborative teams has helped me grow both technically and professionally. What makes the journey special is the encouragement to explore, take ownership, and continuously push beyond my comfort zone. BS Boobalamurugan S Associate Data Scientist \u201c I choose to stay at Crayon Data because of the trust, freedom, and opportunities I get to learn and grow. The culture encourages us to take ownership, share ideas, experiment, and take responsibility. The best part? You are never expected to just follow a path; you are encouraged to create one. MP Meenakshi Priyadharshini Manager - Talent Acquisition \u201c In 3 years at Crayon Data, I\u2019ve grown from a full-stack engineer into building workflow and agentic AI apps for real enterprise problems, with the freedom to own them end-to-end and keep growing into deeper AI work. MM Madasamy Mariappan Lead - UI Engineering \u201c At Crayon, it\u2019s the people and culture that make the difference. The environment is dynamic and fast-paced, challenging you to grow while surrounding you with genuine encouragement, collaboration, and support. SK Sree Krishna"
-        }
-      ],
-      "error": null
+      "matches_no_date_found": [],
+      "error": "Page.goto: Timeout 35000ms exceeded.\nCall log:\nnavigating to \"https://www.crayondata.com/careers/\", waiting until \"domcontentloaded\"\n"
     },
     {
       "company": "Marlabs",
@@ -886,9 +880,9 @@
       "matches_under_3_days": [],
       "matches_no_date_found": [
         {
-          "title_line": "Data Scientist",
+          "title_line": "Skills: Power BI Data Analyst",
           "age_days": null,
-          "jd_context": "Experience: 3 - 5 Years Location: SAN DIEGO IT Data Scientist Skills: Data Science Essentials Experience: 4 - 7 Years Location: HYDERABAD IT Sr. E&D Engineer Skills: Electrical CAD Experience: 2 - 19 Years Location: PUNE IT Sr. Engineer- Embedded Systems Skills: Low power Electronics Power Optimization Experience: 4 - 13 Years Location: PUNE IT"
+          "jd_context": "Location: HYDERABAD IT Sr. ETL Engineer Skills: Power BI Data Analyst Experience: 5 - 10 Years Location: BENGALURU IT Senior Software Engineer Skills: SAP Basis Administration Experience: 4 - 6 Years Location: MUMBAI IT Sr. Developer - Emerging Tech Skills: SAP ABAP Experience: 5 - 7 Years Location: BENGALURU IT Sr. Software Engineer"
         }
       ],
       "error": null
